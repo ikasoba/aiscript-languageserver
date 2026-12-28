@@ -1,0 +1,15 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "extends": "./tsconfig.base.jsonc",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "./dist",
+  },
+  "include": [
+    "**/*"
+  ],
+  "exclude": [
+    "dist/",
+    "**/*.test.ts"
+  ]
+}

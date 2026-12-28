@@ -1,0 +1,17 @@
+[[language]]
+name = "aiscript"
+scope = "source.aiscript"
+injection-regex = "^aiscript$"
+file-types = [ "ais" ]
+indent = { tab-width = 2, unit = "  " }
+comment-tokens = [ "//" ]
+block-comment-tokens = { start = "/*", end = "*/" }
+language-servers = ["aiscript-language-server"]
+
+[[grammar]]
+name = "aiscript"
+source = { git = "https://github.com/aiscript-dev/tree-sitter-aiscript", rev = "807f14bcb0d04ad712244d1d0091a11f05cc621d" }
+
+[language-server.aiscript-language-server]
+command = "node"
+args = [ "server.ts", "--stdio" ]
